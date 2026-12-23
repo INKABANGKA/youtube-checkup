@@ -10,7 +10,7 @@
 <div class="demo w"><div class="in"><p><b>회의용 샘플</b> 입력한 내용은 저장되거나 전송되지 않습니다.</p><div role="group" aria-label="예시 결과 바로 보기"><button class="t" id="ex0">채널 없음 예시</button><button class="t" id="ex1">문의 없음 예시</button><button class="t" id="ex2">문의 있음 예시</button></div></div></div>
 <header class="w"><div class="in"><span class="logo" role="img" aria-label="사이다경제"></span><span class="name">전문직 유튜브 자가진단</span></div></header>
 <main>
-<section id="start"><div class="top w"><img class="scene" src="hero.jpg" width="2400" height="1350" alt="햇빛 드는 창가에 놓인 차가운 사이다 한 잔" fetchpriority="high"><div class="in"><div class="say"><h1 tabindex="-1">내 유튜브, 상담으로 이어질 준비가 됐을까요?</h1><p>세무사, 의사, 변호사처럼 자격으로 일하는 분을 위한 무료 진단입니다. 여덟 문항에 답하면 지금 단계와 다음에 할 일을 리포트로 보내드립니다.</p><div class="cta"><button id="go">진단 시작하기</button><small>약 2분 걸립니다</small></div></div></div></div>
+<section id="start"><div class="top w"><img class="scene" src="hero.jpg" width="2400" height="1350" alt="햇빛 드는 창가에 놓인 차가운 사이다 한 잔" fetchpriority="high"><div class="in"><div class="say"><h1 tabindex="-1">내 유튜브, 상담으로 이어질 준비가 됐을까요?</h1><p>세무사, 의사, 변호사처럼 자격으로 일하는 분을 위한 무료 진단입니다. 아홉 문항에 답하면 지금 단계와 다음에 할 일을 리포트로 보내드립니다.</p><div class="cta"><button id="go">진단 시작하기</button><small>약 2분 걸립니다</small></div></div></div></div>
 <div class="get w"><div class="in sheet"><div class="cap"><h2>리포트에서 알려드리는 것</h2><span id="pwho"></span></div><ol><li><h3>지금 단계</h3><p>목표, 채널, 제작 여건, 마케팅 네 가지로 나눠 봅니다.</p><div id="p1"></div></li><li><h3>먼저 할 일 세 가지</h3><p>쓸 수 있는 시간과 인력에 맞춰 순서를 정해 드립니다.</p><ul id="p2" class="nums"></ul></li><li><h3>직군별 영상 주제</h3><p>40~60대 고객이 상담 전에 궁금해하는 질문으로 골랐습니다.</p><ul id="p3" class="vids"></ul></li></ol></div></div></section>
 
 <section id="quiz" class="w" hidden><div class="in"><div class="qa"><div class="step"><span id="part"></span><span id="num"></span></div><div class="bar" id="bar" aria-hidden="true"></div><h2 id="ask" tabindex="-1"></h2><div id="opts"></div><div class="nav"><button class="t" id="back">이전</button><button class="t" id="next">다음</button></div></div><div class="panel" id="qglass"></div></div></section>
@@ -29,11 +29,13 @@
 <label class="ck" for="ad"><input type="checkbox" id="ad"><span>세미나와 상품 안내를 메일·문자로 받겠습니다 (선택)</span></label></div>
 <div class="full act"><button type="submit">리포트 받기</button><button type="button" class="t" id="back2">문항으로 돌아가기</button></div></form></div></section>
 
-<section id="rep" hidden><div class="top w"><div class="in"><div><h1 id="rt" tabindex="-1"></h1><p id="rs"></p><small id="mail"></small></div><div id="rg" class="panel"></div></div></div>
-<div class="sec w"><div class="in"><h2>네 가지 준비 상태</h2><div id="areas"></div></div></div>
-<div class="sec w"><div class="in"><h2>먼저 할 일 세 가지</h2><ol id="todo"></ol></div></div>
+<section id="rep" hidden><div class="top w"><div class="in"><div class="meta"><span>전문직 유튜브 진단 리포트</span><span id="who"></span><span id="day"></span><button type="button" class="t" id="pdf">PDF로 저장</button></div><div><h1 id="rt" tabindex="-1"></h1><p id="rs"></p><div class="key"><span>가장 먼저 풀 문제</span><b id="key"></b></div><small id="mail"></small></div><div id="rg" class="panel"></div><ol id="stage"></ol></div></div>
+<div class="sec w"><div class="in"><h2>영역별 진단</h2><table><thead><tr><th scope="col">영역</th><th scope="col">수준</th><th scope="col">답변 근거</th><th scope="col">다음 수준으로 가려면</th></tr></thead><tbody id="areas"></tbody></table></div></div>
+<div class="sec w"><div class="in"><h2>한 달 촬영 계획</h2><div><dl class="fig" id="fig"></dl><ol class="weeks" id="weeks"></ol></div></div></div>
+<div class="sec w"><div class="in"><h2>먼저 할 일 세 가지<small>이번 주부터 90일까지</small></h2><ol id="todo"></ol></div></div>
 <div class="sec w"><div class="in"><h2 id="tt"></h2><div><ul id="topic" class="vids"></ul><p class="rule" id="rule"></p></div></div></div>
-<div class="sec w"><div class="in"><h2>비슷한 채널의 성과</h2><div class="slot"><div><h3 id="slot"></h3><p>고객 동의를 받은 뒤 실제 수치로 채웁니다.</p></div><ul><li>채널 이름과 운영 기간</li><li>구독자 변화</li><li>상담 문의 변화</li></ul></div></div></div>
+<div class="sec w case"><div class="in"><h2>비슷한 채널의 성과</h2><div class="slot"><div><h3 id="slot"></h3><p>고객 동의를 받은 뒤 실제 수치로 채웁니다.</p></div><ul><li>채널 이름과 운영 기간</li><li>구독자 변화</li><li>상담 문의 변화</li></ul></div></div></div>
+<div class="sec w"><div class="in"><h2>진단 방법</h2><div class="how"><p>목표, 채널, 제작 여건, 마케팅을 각각 0~3칸으로 매기고, 합계 12칸을 100점으로 환산했습니다. 매주 촬영하기 어려우면 한 달 1번으로, 반나절은 4시간, 하루는 8시간으로 계산했습니다.</p><p>답변만으로 계산한 자가진단이며, 실제 채널 데이터를 분석한 결과는 아닙니다.</p></div></div></div>
 <div class="end w"><div class="in"><h2>다음은 이렇게 이어가세요</h2><div class="c"><article id="c1"><span class="tag">추천</span><h3>전문직 유튜브 세미나</h3><p>일정 준비 중입니다. 전문직 사업자에게 유튜브가 왜 필요한지, 어떻게 시작하면 되는지 이야기하는 자리입니다.</p><button data-m="샘플이라 신청되지 않습니다. 세미나 신청 페이지가 정해지면 이 버튼에 연결합니다.">세미나 신청하기</button></article><article id="c2"><span class="tag">추천</span><h3>채널 운영을 맡기고 싶다면</h3><p>기획부터 촬영, 편집, 상담 연결까지 맡길 수 있는 상품을 소개합니다.</p><button data-m="샘플이라 이동하지 않습니다. 상품 소개 홈페이지 주소가 정해지면 이 버튼에 연결합니다.">상품 소개 보기</button></article></div><p id="msg" role="status"></p><button class="t" id="again">처음부터 다시 하기</button></div></div></section>
 </main>
 <script src="content.js"></script>
@@ -47,45 +49,57 @@ function glass(label,mark){const id='g'+n++;return `<svg class="glass" viewBox="
 <path d="M192 390L250 8" stroke="#ffd93b" stroke-width="13"/><path d="M196 390L254 8" stroke="#e5b800" stroke-width="3" opacity=".55"/>
 <g clip-path="url(#${id})"><g class="liq"><rect x="60" width="240" height="420" fill="url(#${id}l)" opacity=".84"/><ellipse cx="180" rx="112" ry="7" fill="#e9f8fd"/></g><path d="M192 390L250 8" stroke="#ffd93b" stroke-width="13" opacity=".5"/>${BUB.map(([x,y,r])=>`<g class="bub" data-y="${y-r}"><circle cx="${x}" cy="${y}" r="${r}" fill="#fff" opacity="${r>9?1:.8}"/>${r>9?`<path d="M${x-r*.28} ${y-r*.42}L${x+r*.48} ${y}L${x-r*.28} ${y+r*.42}Z" fill="#0a2a3a" stroke="#0a2a3a" stroke-width="2" stroke-linejoin="round"/>`:''}</g>`).join('')}<path d="M88 62H106L126 400H108Z" fill="#fff" opacity=".42"/><path d="M266 62H272L252 400H248Z" fill="#fff" opacity=".4"/></g>
 <path d="M70 60L94 406Q95 420 110 420H250Q265 420 266 406L290 60" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="180" cy="60" rx="110" ry="6" fill="none" stroke="#fff" stroke-width="3"/>
-${mark?`<g class="liq mark"><path d="M296 0H324" stroke-width="2"/><text x="332" y="-6" class="sub">${mark[0]}</text><text x="332" y="16">${mark[1]}</text></g>`:''}</svg>`}
+${mark?`<g class="liq mark"><path d="M296 0H324" stroke-width="2"/><text x="332" y="-18" class="sub">${mark[0]}</text><text x="332" y="18">${mark[1]}</text></g>`:''}</svg>`}
 function fillTo(box,p){const y=level(p);box.querySelectorAll('.liq').forEach(g=>g.style.transform=`translateY(${y}px)`);box.querySelectorAll('.bub').forEach(g=>g.style.opacity=+g.dataset.y>y+10?1:0)}
 function pour(box,p){fillTo(box,.04);box.getBoundingClientRect();requestAnimationFrame(()=>fillTo(box,p))}
 const meter=v=>`<span class="m">${[1,2,3].map(k=>`<i class="${k<=v?'on':''}"></i>`).join('')}</span>`,AREA=['목표','채널','제작 여건','마케팅'];
 const vid=x=>`<li><svg viewBox="0 0 64 36" aria-hidden="true"><path d="M28 11.5L39 18L28 24.5Z"/></svg><span>${x}</span></li>`;
 function show(v,move=true){S.v=v;document.body.dataset.v=v;for(const i of['start','quiz','info','rep'])$(i).hidden=i!==v;if(v==='quiz')quiz();if(v==='info')fillTo($('wait'),.92);if(v==='rep')rep();if(move){scrollTo(0,0);$(v).querySelector('h1,h2').focus({preventScroll:true})}}
-function quiz(){const q=S.q,[p,t,o]=Q[q];fillTo($('qglass'),.06+q/8*.86);$('bar').innerHTML=Q.map((_,i)=>`<i class="${i<=q?'on':''}"></i>`).join('');$('part').textContent=p;$('num').textContent=`8문항 중 ${q+1}번째`;$('ask').textContent=t;$('opts').innerHTML=o.map((x,i)=>`<button type="button" id="o${i}" data-i="${i}" aria-pressed="${S.a[q]===i}">${x}</button>`).join('');$('next').hidden=S.a[q]==null}
-function fwd(){if(S.q===2&&S.a[2]===0){S.a[3]=0;S.q=4}else if(S.q===7)return show('info');else S.q++;show('quiz')}
+function quiz(){const q=S.q,[p,t,o]=Q[q];fillTo($('qglass'),.06+q/Q.length*.86);$('bar').innerHTML=Q.map((_,i)=>`<i class="${i<=q?'on':''}"></i>`).join('');$('part').textContent=p;$('num').textContent=`${Q.length}문항 중 ${q+1}번째`;$('ask').textContent=t;$('opts').innerHTML=o.map((x,i)=>`<button type="button" id="o${i}" data-i="${i}" aria-pressed="${S.a[q]===i}">${x}</button>`).join('');$('next').hidden=S.a[q]==null}
+function fwd(){if(S.q===2&&S.a[2]===0){S.a[3]=0;S.q=4}else if(S.q===Q.length-1)return show('info');else S.q++;show('quiz')}
 function prev(){if(S.q===0)return show('start');S.q=S.q===4&&S.a[2]===0?2:S.q-1;show('quiz')}
 // 답(a)과 입력(f)으로 리포트 내용을 계산합니다. 시작 화면 미리보기도 같은 계산을 씁니다.
-function calc(a,f){const ty=a[2]===0?0:a[6]===2?2:1,job=J[f.job]?f.job:'그 밖의 전문직',who=job==='그 밖의 전문직'?'전문가':job;
-const lv=[1+(a[0]!==3)+(a[1]!==3),a[2]===0?0:a[2]===1?1:a[3]>=2?3:a[3]===1?2:1,Math.min(3,Math.round((a[4]+a[5]*1.5)/2)),[1,2,3,2,0][a[6]]],sum=lv.reduce((x,y)=>x+y,0),p=.1+sum/12*.86;
+const SHOTS=[1,4,8,12],HOURS=[1,2,4,8]; // 문항 5, 6의 선택지를 한 달 촬영 횟수와 한 번 촬영 시간으로
+function calc(a,f){const[goal,cust,ch,up,freq,dur,staff,src,cost]=a,ty=ch===0?0:src===2?2:1,job=J[f.job]?f.job:'그 밖의 전문직',who=job==='그 밖의 전문직'?'전문가':job;
+const shots=SHOTS[freq],hours=shots*HOURS[dur],time=hours<2?0:hours<4?1:hours<8?2:3;
+const lv=[1+(goal!==3)+(cust!==3),ch===0?0:ch===1?1:up>=2?3:up===1?2:1,Math.min(3,Math.round((time+staff*1.5)/2)),[1,2,3,2,0][src]],sum=lv.reduce((x,y)=>x+y,0),p=.1+sum/12*.86,score=Math.round(sum/12*100);
 const o=i=>Q[i][2][a[i]];
-const note=[`${o(0)}. 원하는 고객: ${o(1)}`,a[2]===0?'운영 중인 채널이 없다':`${o(2)}. 한 달 업로드: ${o(3)}`,`촬영 시간: ${o(4)}. 기획과 편집: ${o(5)}`,`문의 경로: ${o(6)}. 월 마케팅비: ${o(7)}`];
-const shoot=a[4]<2?['한 달에 두 시간만 비우기','길게 찍을 시간이 없으니 짧은 질의응답 네 개를 하루에 몰아 찍습니다.']:['촬영일을 한 달에 하루로 고정하기','한 번에 서너 편을 찍어 두면 바쁜 달에도 업로드가 끊기지 않습니다.'];
-const help=a[5]===0?['기획과 편집을 맡을 사람 정하기','혼자 다 하면 오래 가기 어렵습니다. 직원과 나눌지 외부에 맡길지 먼저 정하세요.']:null;
-const D=[[['첫 영상 주제 네 개 고르기','상담에서 자주 듣는 질문을 적고, 아래 주제와 겹치는 것부터 시작하세요.'],shoot,help||['상담 신청 창구 하나 만들기','전화, 카카오톡, 신청서 가운데 하나만 정해 모든 영상 설명란에 넣습니다.']],
-[['영상 제목을 고객의 질문으로 바꾸기','업무 이름보다 고객이 실제로 묻는 말이 들어가야 필요한 사람이 누릅니다.'],['상담 방법을 한 가지만 안내하기','영상 끝과 설명란 첫 줄에 같은 신청 방법을 넣으세요.'],a[3]<2?shoot:help||['반응이 좋았던 영상의 후속편 만들기','가장 많이 본 영상의 댓글과 질문에서 다음 주제를 고르세요.']],
-[['문의가 온 영상을 찾아 시리즈로 늘리기','상담 신청서에 어떤 영상을 보고 왔는지 묻는 칸을 넣으면 찾을 수 있습니다.'],['원하는 고객을 영상에서 분명히 말하기','누구에게 도움이 되는 내용인지 앞부분에 말하면 맞는 문의가 늘어납니다.'],help||['영상별 문의 수를 달마다 적기','조회수보다 문의 수를 기준으로 다음 영상을 정하세요.']]][ty];
-return{ty,job,who,lv,sum,p,note,D,buy:a[5]===0||a[4]===0}}
-function rep(){const f=S.f,{ty,job,who,lv,sum,p,note,D,buy}=calc(S.a,f);
-$('rt').textContent=`${f.name||'고객'} ${who}님은 ${T[ty][0]}`;$('rs').textContent=T[ty][1];$('mail').textContent=`실제 서비스에서는 ${f.email||'입력한 메일'}로 발송합니다. 샘플에서는 바로 보여드립니다.`;
-$('rg').innerHTML=glass(`준비 상태 12칸 중 ${sum}칸만큼 채워진 사이다 잔`,['12칸 중',`${sum}칸 준비됨`]);pour($('rg'),p);
-$('areas').innerHTML=AREA.map((x,i)=>`<div class="ar"><b>${x}</b>${meter(lv[i])}<em>${L[lv[i]]}</em><p>${note[i]}</p></div>`).join('');
-$('todo').innerHTML=D.map(x=>`<li><div><h3>${x[0]}</h3><p>${x[1]}</p></div></li>`).join('');
-$('tt').textContent=job==='그 밖의 전문직'?'추천 영상 주제':`${job}에게 추천하는 영상 주제`;$('topic').innerHTML=J[job][0].map(vid).join('');$('rule').textContent=J[job][1];$('slot').textContent=`${job==='그 밖의 전문직'?'비슷한 직군':job} 대행 채널 사례 자리`;
-$('c1').className=buy?'':'best';$('c2').className=buy?'best':'';$('c1').firstElementChild.hidden=buy;$('c2').firstElementChild.hidden=!buy;$('msg').textContent=''}
+const note=[`${o(0)}. 원하는 고객: ${o(1)}`,ch===0?'운영 중인 채널이 없다':`${o(2)}. 한 달 업로드: ${o(3)}`,`촬영: ${freq?'1주일에 ':''}${o(4)}, 한 번에 ${o(5)}. 기획과 편집: ${o(6)}`,`문의 경로: ${o(7)}. 월 마케팅비: ${o(8)}`];
+const keep='지금 수준 유지하기',next=[goal===3?'유튜브로 얻을 것 하나 정하기':cust===3?'늘리고 싶은 고객 정하기':keep,[ '채널을 만들고 영상 올리기',ch===1?'멈춘 채널 다시 운영하기':'한 달에 1편 이상 올리기','한 달에 3편 이상 올리기',keep][lv[1]],lv[2]===3?keep:staff<2?'기획과 편집 전담자 정하기':'촬영 시간 더 확보하기',['문의가 들어올 경로 하나 만들기','소개 말고 검색이나 광고로도 문의 받기','유튜브에서도 문의 받기',keep][lv[3]]];
+// 할 일: [제목, 설명, 완료 기준]
+const shoot=time<2?['한 달에 두 시간만 비우기','길게 찍을 시간이 없으니 짧은 질의응답 네 개를 하루에 몰아 찍습니다.','짧은 질의응답 네 개를 찍었다']:freq?[`1주일에 ${[0,1,2,3][freq]}번, 촬영 요일 고정하기`,'요일을 정해 두면 바쁜 달에도 업로드가 끊기지 않습니다.','다음 달 촬영 요일이 달력에 있다']:['촬영일을 한 달에 하루로 고정하기','한 번에 서너 편을 찍어 두면 바쁜 달에도 업로드가 끊기지 않습니다.','다음 석 달 촬영일이 달력에 있다'];
+const help=staff===0?['기획과 편집을 맡을 사람 정하기','혼자 다 하면 오래 가기 어렵습니다. 직원과 나눌지 외부에 맡길지 먼저 정하세요.','기획과 편집 담당자가 정해졌다']:null;
+const topics=['첫 영상 주제 네 개 고르기','상담에서 자주 듣는 질문을 적고, 아래 주제와 겹치는 것부터 시작하세요.','질문 네 개를 적은 목록이 있다'];
+const D=[help?[topics,shoot,help]:[topics,['상담 신청 창구 하나 만들기','전화, 카카오톡, 신청서 가운데 하나만 정해 모든 영상 설명란에 넣습니다.','신청 방법 하나가 정해졌다'],shoot],
+[['영상 제목을 고객의 질문으로 바꾸기','업무 이름보다 고객이 실제로 묻는 말이 들어가야 필요한 사람이 누릅니다.','최근 영상 제목에 고객의 질문이 들어 있다'],['상담 방법을 한 가지만 안내하기','영상 끝과 설명란 첫 줄에 같은 신청 방법을 넣으세요.','영상 끝과 설명란의 안내가 같다'],up<2?shoot:help||['반응이 좋았던 영상의 후속편 만들기','가장 많이 본 영상의 댓글과 질문에서 다음 주제를 고르세요.','후속편 주제가 정해졌다']],
+[['문의가 온 영상을 찾아 시리즈로 늘리기','상담 신청서에 어떤 영상을 보고 왔는지 묻는 칸을 넣으면 찾을 수 있습니다.','문의가 온 영상 목록이 있다'],['원하는 고객을 영상에서 분명히 말하기','누구에게 도움이 되는 내용인지 앞부분에 말하면 맞는 문의가 늘어납니다.','영상 앞부분에 대상 고객이 나온다'],help||['영상별 문의 수를 달마다 적기','조회수보다 문의 수를 기준으로 다음 영상을 정하세요.','영상별 문의 수를 적은 표가 있다']]][ty];
+return{ty,job,who,lv,sum,score,p,note,next,D,freq,dur,shots,hours,buy:staff===0||time===0}}
+function rep(){const f=S.f,{ty,job,who,lv,score,p,note,next,D,freq,dur,shots,hours,buy}=calc(S.a,f),put=(i,t)=>$(i).textContent=t;
+put('who',[`${f.name||'고객'} ${who}`,f.firm].filter(Boolean).join(', '));put('day','진단일 '+new Date().toLocaleDateString('ko-KR',{year:'numeric',month:'long',day:'numeric'}));
+put('rt',`${f.name||'고객'} ${who}님은 ${T[ty][0]}`);put('rs',T[ty][1]);put('key',T[ty][2]);put('mail',`실제 서비스에서는 ${f.email||'입력한 메일'}로 발송합니다. 샘플에서는 바로 보여드립니다.`);
+$('rg').innerHTML=glass(`종합 준비도 100점 중 ${score}점만큼 채워진 사이다 잔`,['종합 준비도',score+'점']);pour($('rg'),p);
+$('stage').innerHTML=STAGE.map((x,i)=>`<li class="${i<=ty?'on':''}"${i===ty?' aria-current="step"':''}><b>${i+1}단계 ${x}</b>${i===ty?'<span>지금 여기</span>':''}</li>`).join('');
+$('areas').innerHTML=AREA.map((x,i)=>`<tr><th scope="row">${x}</th><td>${L[lv[i]]}${meter(lv[i])}</td><td data-h="답변 근거">${note[i]}</td><td data-h="다음 수준으로 가려면">${next[i]}</td></tr>`).join('');
+const more=freq===3?' 이상':'';
+$('fig').innerHTML=[['한 달 촬영 횟수',shots+'번'+more],['한 달 촬영 시간',`${hours}시간${freq===3&&dur===0?' 안팎':dur===0?' 이하':more}`],['한 번 촬영',Q[5][2][dur]]].map(x=>`<div><dt>${x[0]}</dt><dd>${x[1]}</dd></div>`).join('');
+$('weeks').innerHTML=[1,2,3,4].map(w=>{const k=freq||+(w===1);return `<li><b>${w}주차</b><span class="slots">${[1,2,3].map(i=>`<svg class="${i<=k?'on':''}" viewBox="0 0 64 36" aria-hidden="true"><path d="M28 11.5L39 18L28 24.5Z"/></svg>`).join('')}</span><span>${k?`촬영 ${k}번${more}`:'촬영 없음'}</span></li>`}).join('');
+$('todo').innerHTML=D.map((x,i)=>`<li><b>${['이번 주','이번 달','3개월 안'][i]}</b><div><h3>${x[0]}</h3><p>${x[1]}</p><p class="done">완료 기준: ${x[2]}</p></div></li>`).join('');
+put('tt',job==='그 밖의 전문직'?'추천 영상 주제':`${job}에게 추천하는 영상 주제`);$('topic').innerHTML=J[job][0].map(vid).join('');put('rule',J[job][1]);put('slot',`${job==='그 밖의 전문직'?'비슷한 직군':job} 대행 채널 사례 자리`);
+$('c1').className=buy?'':'best';$('c2').className=buy?'best':'';$('c1').firstElementChild.hidden=buy;$('c2').firstElementChild.hidden=!buy;put('msg','')}
 function preview(){const f={name:EF[1][0],job:EF[1][1]},{lv,job,D}=calc(EX[1],f);$('pwho').textContent=`예시: ${f.name} ${job}`;
 $('p1').innerHTML=AREA.map((x,i)=>`<div class="pr"><b>${x}</b>${meter(lv[i])}<em>${L[lv[i]]}</em></div>`).join('');$('p2').innerHTML=D.map(x=>`<li>${x[0]}</li>`).join('');$('p3').innerHTML=J[job][0].map(vid).join('')}
 const F=['name','job','email','tel','firm','area','site'];
 function fill(){for(const k of F)$(k).value=S.f[k]||'';$('agree').checked=!!S.f.agree;$('ad').checked=!!S.f.ad}
 function err(id,m){const e=$(id),box=e.closest('div');box.querySelector('#'+id+'-e')?.remove();e.removeAttribute('aria-invalid');e.removeAttribute('aria-describedby');if(m){e.setAttribute('aria-invalid','true');e.setAttribute('aria-describedby',id+'-e');const p=document.createElement('p');p.className='er';p.id=id+'-e';p.textContent=m;(id==='agree'?e.closest('label'):e).after(p)}return m?e:null}
 $('job').insertAdjacentHTML('beforeend',Object.keys(J).map(x=>`<option>${x}</option>`).join(''));$('qglass').innerHTML=glass('답한 만큼 차오르는 사이다 잔');$('wait').innerHTML=glass('가득 찬 사이다 잔');preview();
-$('go').onclick=()=>{S.q=0;show('quiz')};$('back').onclick=prev;$('next').onclick=fwd;$('back2').onclick=()=>{S.q=7;show('quiz')};
+$('go').onclick=()=>{S.q=0;show('quiz')};$('back').onclick=prev;$('next').onclick=fwd;$('back2').onclick=()=>{S.q=Q.length-1;show('quiz')};
 $('opts').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.a[S.q]=+b.dataset.i;fwd()};
 $('f').oninput=e=>{const t=e.target;S.f[t.id]=t.type==='checkbox'?t.checked:t.value;if(t.getAttribute('aria-invalid'))err(t.id,'')};
 $('f').onsubmit=e=>{e.preventDefault();const v=k=>$(k).value.trim();const bad=[err('name',v('name')?'':'이름을 입력해 주세요.'),err('job',v('job')?'':'직군을 골라 주세요.'),err('email',/^\S+@\S+\.\S+$/.test(v('email'))?'':'이메일 주소를 확인해 주세요.'),err('tel',v('tel').replace(/\D/g,'').length>=9?'':'연락처를 확인해 주세요.'),err('firm',v('firm')?'':'상호를 입력해 주세요.'),err('agree',$('agree').checked?'':'리포트를 보내려면 필수 동의가 필요합니다.')].filter(Boolean);if(bad.length)return bad[0].focus();show('rep')};
-[0,1,2].forEach(i=>$('ex'+i).onclick=()=>{S.a=[...EX[i]];S.q=7;S.f={name:EF[i][0],job:EF[i][1],email:'name@example.com',tel:'010-0000-0000',firm:'예시 사무소',agree:true};fill();show('rep')});
+[0,1,2].forEach(i=>$('ex'+i).onclick=()=>{S.a=[...EX[i]];S.q=Q.length-1;S.f={name:EF[i][0],job:EF[i][1],email:'name@example.com',tel:'010-0000-0000',firm:'예시 사무소',agree:true};fill();show('rep')});
 document.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{$('msg').textContent=b.dataset.m});
+// 인쇄 창에서 'PDF로 저장'을 고르면 파일 이름에 받는 사람이 들어갑니다
+$('pdf').onclick=()=>{const t=document.title;document.title=`유튜브 진단 리포트 ${S.f.name||''}`.trim();addEventListener('afterprint',()=>document.title=t,{once:true});print()};
 $('again').onclick=()=>{S={v:'start',q:0,a:[],f:{}};fill();show('start')};
 document.body.dataset.v='start';
 const start=d=>{if(d&&d.v){S=d;fill();show(S.v,false)}};
